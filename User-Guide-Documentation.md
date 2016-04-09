@@ -1,2 +1,2 @@
 ## Overview
-This documentation describe how to install and implement MageTimeslot booking calendar. Please refer Developer Documentation for extend MageTimeslot functions.
+This documentation describe how to install and implement MageTimeslot booking calendar. Please refer [Developer Documentation](https://github.com/stepzerosolutions/MageTimeslot/wiki/Developer-Documentation) for extend MageTimeslot functions.
