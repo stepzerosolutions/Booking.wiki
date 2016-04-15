@@ -8,5 +8,5 @@ Lets assume 3 Air Craft with following combination
 
 Jumps Available
 1. 16K Feet Jump - 30 min
-1. 30K Feet Jump - 30 min
-1. 15K Feet Jump - 30 min
+2. 30K Feet Jump - 30 min
+3. 15K Feet Jump - 30 min
