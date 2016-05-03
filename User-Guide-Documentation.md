@@ -8,7 +8,9 @@ Booking module can split in to several sections
 This is the starting point of your system. Variation type is the basic level entity of your business. 
 
 Example of variation types are
+
 1. If your business is water rides with available functions are rafting, kayaking and hotdogs, then you can have 3 variation types Rafting, Kayaking, and Hotdog
+
 2. If you hire few vehicles 2 cars, 3 vans , 2 motorbikes then you can have 3 variation types Cars, Vans and Motorbikes
 
 
