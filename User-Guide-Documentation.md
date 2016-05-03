@@ -3,7 +3,11 @@ This documentation describe how to install and implement MageTimeslot booking ca
 
 
 ## Getting Start
-Booking module can split in to several sections
+Booking module is ideal for business that carry out timeslot base operations.
+
+Booking module can split in to several sections.
+
+
 ### Variation Types
 This is the starting point of your system. Variation type is the basic level entity of your business. 
 
