@@ -13,7 +13,7 @@ Example of variation types are
 
 2. If you rent few vehicles 2 cars, 3 vans , 2 motorbikes then you can have 3 variation types Cars, Vans and Motorbikes
 
-3. If you rent out hotel rooms you can have several variation types such as Dulux Rooms, Single Rooms, Double Rooms, Cabins or Caravan Parking
+3. If you rent out hotel rooms you can have several variation types such as Single Rooms, Double Rooms, Cabins or Caravan Parking
 
 
 Variation types can be access through admin menu
