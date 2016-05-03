@@ -7,7 +7,9 @@ Booking module can split in to several sections
 ### Variation Types
 This is the starting point of your system. Variation type is the basic level entity of your business. 
 
-Variation types can be access through <code>Admin menu -> Products -> Booking System -> Variation Types</code>
+Variation types can be access through admin menu
+<code>Admin menu -> Products -> Booking System -> Variation Types</code>
+
 
 ### Variations
 ### Variation Groups
