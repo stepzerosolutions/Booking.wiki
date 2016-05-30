@@ -26,4 +26,10 @@ Variation types can be access through admin menu
 
 
 ### Variations
+
+
+<code>Admin menu -> Products -> Booking System -> Variations</code>
+
+
 ### Variation Groups
+<code>Admin menu -> Products -> Booking System -> Variation Groups</code>
