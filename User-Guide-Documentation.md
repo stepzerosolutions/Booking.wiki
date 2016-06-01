@@ -38,7 +38,7 @@ Variations have following options
 
 Example of variations for above three examples are
 
-1. Raft 1, Raft 2, Raft 3,  Kayak 1, Kayak 3. So in simple you can assign available salable variation along with no of seats that you can sell.
+1. Raft 1, Raft 2, Raft 3,  Kayak 1, Kayak 3. Where Rafts can have 7 Units and Kayaks can have only 1 or 2 units base on kayak type.
 
 2. Car 1, Car 2, Van 1, Van 2, Van 3, Motorbike 1, Motorbike 2 (Here you can set Units to 1 since you only rent full entity)
 
