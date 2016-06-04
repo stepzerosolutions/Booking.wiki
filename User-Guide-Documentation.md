@@ -42,11 +42,36 @@ Example of variations for above three examples are
 
 2. Car 1, Car 2, Van 1, Van 2, Van 3, Motorbike 1, Motorbike 2 (Here you can set Units to 1 since you only rent full entity)
 
-3. Single Rooms 1,Single Rooms 2, Double Room, Cabin 1, Cabin 1 (Here to you can set Units to 1 since you only rent full entity)
+3. Single Rooms 1,Single Rooms 2, Double Room, Cabin 1, Cabin 2 (Here to you can set Units to 1 since you only rent full entity)
 
 
 <code>Admin menu -> Products -> Booking System -> Variations</code>
 
 
 ### Variation Groups
+
+With Variation Groups you can create group of variations 
+
+* Title: Group Title
+* Allow Unit booking : Allow full unit booking(Full raft with 8 seats) 
+* Variations : Multi Select list of variations
+
+Examples of Variation groups are
+
+1. Create Rafts Group by selection Raft 1, Raft 2, Raft 3. Create Kayaks Group by selecting  Kayak 1, Kayak 3. 
+
+2. Create Cars Group by selecting Car 1, Car 2. Create Vans Group with Van 1, Van 2, Van 3. Create Motorbikes Group by selecting Motorbike 1, Motorbike 2
+
+3. Create Single Rooms Group with Single Rooms 1,Single Rooms 2. Create Double Room with only Double Room. Create Cabins Group by selecting Cabin 1, Cabin 2.
+
 <code>Admin menu -> Products -> Booking System -> Variation Groups</code>
+
+
+### Variation Groups Options
+
+With Variation Groups you can create time slots available for your activity
+
+* Select Group: Select Variation 
+* Bookings Starting Hour : No of units or seats this variation have
+* Booking Duration : Variation type this variation belong to
+* Allow Multiple Dates : Is this Variation active
